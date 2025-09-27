@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<meta name="description"
+    content="Destiny 2 Pinnacle Tracker helps you keep track of your weekly pinnacle rewards, including Nightfall, Gambit, Crucible, Iron Banner, Seasonal Activity, and Raids. Stay on top of your Destiny 2 activities and never miss a reward!">
+<meta name="author" content="Iambjamin">
+<meta name="keywords"
+    content="destiny 2, destiny 2 pinnacle tracker, destiny 2 weekly reset, destiny 2 weekly challenges, destiny 2 weekly pinnacle rewards, destiny 2 weapons, destiny 2 armor">
+
+<html lang="en">
+
+</html>
+
+
+
+<head>
+    <title>Pinnacle Tracker</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <div style="text-align: center; margin-top: 20px;">
+        <h1 style="color: #d1d1d1;"><em>Destiny 2 Pinnacle Tracker</em></h1>
+        <h2><a href="https://www.todayindestiny.com/" target="_blank">Today in Destiny</a></h2>
+
+
+    </div>
+    <style>
+        body {
+            background-color: #68615e;
+            font-family: Arial, sans-serif;
+            color: #d1d1d1;
+            margin: 0;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        h1 {
+            font-size: 32px;
+            border: 3px solid #9c9c9c;
+            background-color: #141414;
+            color: #ffffff;
+            padding: 10px;
+            display: inline-block;
+        }
+
+        h2 {
+            font-size: 36px;
+        }
+
+        h3 {
+            font-size: 24px;
+            color: #d1d1d1;
+        }
+
+        dl {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #141414;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(238, 235, 235, 0.1);
+            text-align: left;
+        }
+
+        dt {
+            font-weight: bold;
+            font-size: 40px;
+        }
+
+        dd {
+            font-size: 20px;
+            color: #9c9c9c;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: #ffffff;
+        }
+
+        input[type="checkbox"] {
+            margin-right: 20px;
+        }
+
+        dl dt {
+            margin-top: 50px;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background-size: cover;
+            background-position: center;
+            animation: backgroundChange 200s infinite;
+        }
+
+        @keyframes backgroundChange {
+            0% {
+                background-image: url('1A242BBA-4E16-49BA-902C-447C4575B9FE.png');
+            }
+
+            10% {
+                background-image: url('1E7D4A94-65F9-42DD-B9FF-ADC00D9E252A.png');
+            }
+
+            20% {
+                background-image: url('2FF98CE3-B1DE-406D-A5A1-CC1AA1A1B750.png');
+            }
+
+            30% {
+                background-image: url('31DEC001-D5CC-4137-AFFD-40172910E050.png');
+            }
+
+            40% {
+                background-image: url('39E9B271-B67A-447D-9EEC-E8923ECB5B2A.png');
+            }
+
+            50% {
+                background-image: url('40710600-16D3-4BC9-B918-AF1E46D18845.png');
+            }
+
+            60% {
+                background-image: url('58BE7162-6FD3-422E-B933-9033F01701BF.png');
+            }
+
+            70% {
+                background-image: url('7B074D89-7FBE-4EB1-9360-10970E08795C.png');
+            }
+
+            80% {
+                background-image: url('86BFA2C1-8310-4777-B682-6EC3B10F428A.png');
+            }
+
+            90% {
+                background-image: url('9C18D3AF-E7E5-4B0A-B805-1D7DFD65DC65.png');
+            }
+
+            100% {
+                background-image: url('1A242BBA-4E16-49BA-902C-447C4575B9FE.png');
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <script scr="welcome.js"></script>
+
+    <dl>
+        <dt>
+            <h3>Welcome to the Destiny 2 Pinnacle Tracker! Never miss your weekly pinnacle rewards again. Our tracker
+                helps you stay on top of your characters, activities, and reset cycles—so you can focus on gearing up,
+                not guessing what's left.</h3>
+            <input type="checkbox" onchange="toggleCompleted(this)">
+            <b class="task-title">Nightfall</b>
+        </dt>
+        <dd>Complete a Nightfall: The Ordeal strike on Grandmaster difficulty.</dd>
+
+        <dt>
+            <input type="checkbox" onchange="toggleCompleted(this)">
+            <b class="task-title">Gambit</b>
+        </dt>
+        <dd>Win 7 Gambit matches.</dd>
+
+        <dt>
+            <input type="checkbox" onchange="toggleCompleted(this)">
+            <b class="task-title">Crucible</b>
+        </dt>
+        <dd>Win 7 Crucible matches.</dd>
+
+        <dt>
+            <input type="checkbox" onchange="toggleCompleted(this)">
+            <b class="task-title">Iron Banner</b>
+        </dt>
+        <dd>Complete 3 Iron Banner matches.</dd>
+
+        <dt>
+            <input type="checkbox" onchange="toggleCompleted(this)">
+            <b class="task-title">Seasonal Activity</b>
+        </dt>
+        <dd>Complete the seasonal activity.</dd>
+
+        <dt>
+            <input type="checkbox" onchange="toggleCompleted(this)">
+            <b class="task-title">Raid</b>
+        </dt>
+        <dd>Complete a raid or dungeon.</dd>
+    </dl>
+
+    <script>
+        function toggleCompleted(checkbox) {
+            const taskTitle = checkbox.nextElementSibling;
+            if (checkbox.checked) {
+                taskTitle.classList.add('completed');
+            } else {
+                taskTitle.classList.remove('completed');
+            }
+        }
+    </script>
+
+    <footer style="text-align: center; margin-top: 20px;">
+        <p>© 2023 Iambjamin. All rights reserved.</p>
+        <p><a href="https://www.instagram.com/therealbenswindells/" target="_blank">Instagram</a></p>
+        <p><a href="https://www.youtube.com/@iambjamin" target="_blank">YouTube</a></p>
+</body>
+
+</html>
